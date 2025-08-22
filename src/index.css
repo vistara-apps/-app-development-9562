@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: hsl(220 80% 50%);
+  --color-secondary: hsl(180 60% 45%);
+  --color-accent: hsl(30 90% 55%);
+  --color-background: hsl(220 15% 95%);
+  --color-surface: hsl(220 20% 98%);
+  --color-text-primary: hsl(220 15% 20%);
+  --color-text-secondary: hsl(220 15% 40%);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+  }
+}
+
+@layer components {
+  .container {
+    max-width: 80rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
